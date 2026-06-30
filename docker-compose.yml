@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  booking-orchestrator:
+    build: .
+    container_name: realates-booking-orchestrator
+    environment:
+      - AGENCY_TIMEZONE=Africa/Cairo
+      - DEFAULT_CLIENT_TIMEZONE=Asia/Katmandu
